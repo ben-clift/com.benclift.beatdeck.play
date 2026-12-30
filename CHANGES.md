@@ -22,3 +22,4 @@ Forked from SideDeck 1.1.1 (https://github.com/manueljpy/SideDeck), 20 Oct 2026.
 - Removed the Free music page (Jamendo, Internet Archive).
 - Removed log sending to GitHub. The log stays on the phone and can be copied.
 - Music now comes only from the user's own files or their own Subsonic server.
+- Turned off Android backup, so the app's saved data (including a music server password) is not copied off the phone that way.
