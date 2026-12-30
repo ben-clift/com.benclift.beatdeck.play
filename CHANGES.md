@@ -17,3 +17,8 @@ Forked from SideDeck 1.1.1 (https://github.com/manueljpy/SideDeck), 20 Oct 2026.
 ## Effects
 - Master FX unit in the engine (`native/engine/fx.hpp`): echo (ping-pong, tempo-synced), reverb, flanger.
 - FX pull-down on the controller screen (top right), next to the Automix pull-down.
+
+## A version to sell (30 Dec 2026)
+- Removed the Free music page (Jamendo, Internet Archive).
+- Removed log sending to GitHub. The log stays on the phone and can be copied.
+- Music now comes only from the user's own files or their own Subsonic server.

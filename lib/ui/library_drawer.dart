@@ -11,7 +11,6 @@ import 'package:sidedeck/state/dj_controller.dart';
 import 'package:sidedeck/state/library_controller.dart';
 import 'package:sidedeck/state/playlist_controller.dart';
 import 'package:sidedeck/ui/playlists_panel.dart';
-import 'package:sidedeck/ui/free_music_page.dart';
 import 'package:sidedeck/subsonic/subsonic_client.dart';
 import 'package:sidedeck/state/backup_tracks.dart';
 import 'package:sidedeck/ui/export_sheet.dart';
@@ -544,16 +543,6 @@ class _LibraryOverlayState extends State<LibraryOverlay> {
                       visualDensity: VisualDensity.compact,
                       onPressed: () => _duplicates(lib),
                       icon: const Icon(Icons.content_copy, size: 22),
-                    ),
-                    IconButton(
-                      tooltip: 'Free music (Jamendo, Internet Archive)',
-                      visualDensity: VisualDensity.compact,
-                      onPressed: () => Navigator.of(context).push(
-                        MaterialPageRoute<void>(
-                          builder: (_) => FreeMusicPage(library: lib),
-                        ),
-                      ),
-                      icon: const Icon(Icons.library_music, size: 22),
                     ),
                     IconButton(
                       tooltip: 'Add files (phone, Drive or other cloud)',

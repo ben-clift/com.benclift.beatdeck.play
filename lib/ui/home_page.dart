@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:sidedeck/state/screen_brightness.dart';
 import 'package:sidedeck/state/avoids.dart';
 import 'package:sidedeck/debug/debug_log.dart';
-import 'package:sidedeck/debug/log_upload.dart';
 import 'package:sidedeck/state/dislikes.dart';
 import 'package:sidedeck/state/ratings.dart';
 import 'package:flutter/services.dart';
@@ -52,7 +51,7 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
     LookController.instance.load();
     _dj = DjController();
     _library = LibraryController();
-    DebugLog.instance.init().then((_) => LogUpload.load());
+    DebugLog.instance.init();
     Dislikes.instance.load();
     Avoids.instance.load();
     _dj.loadBreakBass();
